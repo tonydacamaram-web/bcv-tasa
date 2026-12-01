@@ -283,5 +283,10 @@
     "usd": 928.5454,
     "eur": 1016.30222575,
     "fuente": "ve.dolarapi.com"
+  },
+  "2026-12-01": {
+    "usd": 930.0032,
+    "eur": 1012.5130839,
+    "fuente": "ve.dolarapi.com"
   }
 }
