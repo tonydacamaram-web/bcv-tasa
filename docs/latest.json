@@ -1,13 +1,13 @@
 {
-  "usd": 926.3592,
-  "fecha_valor": "2026-11-27",
-  "eur": 1016.86449384,
+  "usd": 928.5454,
+  "fecha_valor": "2026-11-30",
+  "eur": 1016.30222575,
   "fuente": "ve.dolarapi.com",
   "anterior": {
-    "fecha_valor": "2026-11-26",
-    "usd": 924.3534,
-    "eur": 1011.7325269,
+    "fecha_valor": "2026-11-27",
+    "usd": 926.3592,
+    "eur": 1016.86449384,
     "fuente": "ve.dolarapi.com"
   },
-  "actualizado": "2026-11-27T04:54:21Z"
+  "actualizado": "2026-12-01T03:28:33Z"
 }
