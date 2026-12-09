@@ -1,13 +1,13 @@
 {
-  "usd": 936.9604,
-  "fecha_valor": "2026-12-08",
-  "eur": 1017.39845034,
+  "usd": 937.3539,
+  "fecha_valor": "2026-12-09",
+  "eur": 1017.33830828,
   "fuente": "ve.dolarapi.com",
   "anterior": {
-    "fecha_valor": "2026-12-07",
-    "usd": 936.3518,
-    "eur": 1013.25437333,
+    "fecha_valor": "2026-12-08",
+    "usd": 936.9604,
+    "eur": 1017.39845034,
     "fuente": "ve.dolarapi.com"
   },
-  "actualizado": "2026-12-08T06:41:37Z"
+  "actualizado": "2026-12-09T04:36:51Z"
 }
